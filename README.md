@@ -7,7 +7,7 @@
 
 <p align="center">
   <b>Full-Stack Developer · IA aplicada · Cloud</b><br>
-  Del modelo de IA al servidor en producción.
+
 </p>
 
 <p align="center">
